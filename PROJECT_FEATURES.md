@@ -8,4 +8,7 @@
 ## F-11: Develop new passport application form
 Create the application form for new passport requests, including data capture and document upload handling.
 **Status: Implemented**
+## f2.5.6:Create citizen profile page
+ verify accurate display of user information,access control and profile data retrival after login. 
+**Status:Implemented**
 
